@@ -1,0 +1,10 @@
+{
+  "name": "EKO-SYSTEM Wołów",
+  "short_name": "EKO-SYSTEM",
+  "lang": "pl",
+  "description": "Przydomowe oczyszczalnie ścieków, zbiorniki na deszczówkę, transport kruszyw, przyłącza i usługi koparką. Wołów i Dolny Śląsk.",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#64a84c"
+}
